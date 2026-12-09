@@ -1,8 +1,8 @@
 # 100bcards-AVVersion · 银幕手帖
 
-本仓库的女优收藏版直接修改了上游的 [multi/index.html](multi/index.html)。下载该文件后用浏览器打开，即可离线使用。当前收录 300 位人物，每人一张卡。JULIA、白峰美羽和相泽南为 UR。
+本仓库的女优收藏版直接修改了上游的 [multi/index.html](multi/index.html)。下载该文件后用浏览器打开，即可离线使用。当前收录 400 位人物，每人一张卡。JULIA、白峰美羽和相泽南为 UR。
 
-市场提供 S1、IdeaPocket、MOODYZ 和 Madonna 四种厂牌包。厂牌按有记录的合作收录，同一人可以进入多个包。图鉴支持按厂牌筛选，也可按艺名、已收录的别名或出道年份搜索。
+市场提供 S1、IdeaPocket、MOODYZ、Madonna 和 PRESTIGE（蚊香社）五种厂牌包。蚊香社包收录 113 人，从明日花绮罗于 2009 年 10 月转入厂牌，一直排到 2025 年出道的三佳诗。厂牌按有记录的合作收录，同一人可以进入多个包。图鉴支持按厂牌筛选，也可按艺名、已收录的别名或出道年份搜索。[明日花绮罗的厂牌经历](https://en.wikipedia.org/wiki/Kirara_Asuka) · [PRESTIGE 历年名单](https://zh.wikipedia.org/wiki/PRESTIGE)
 
 人物、卡片和厂牌都内嵌在该文件中。搜索 `globalThis.PEOPLE`、`globalThis.CARD_EDITIONS` 和 `globalThis.ALBUM_LABELS` 即可定位。添加人物时保留已有 ID 和卡号。厂牌记录的 `credits` 关联人物 ID，设置 `packMark` 后即会生成对应卡包。图片来源和署名逐张列在游戏的「说明」里，厂牌资料照的权利归原权利人。[主题包待办](TODO.md)
 
