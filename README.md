@@ -1,4 +1,12 @@
-# 1 in 100 Billion · 1000亿分之一
+# 100bcards-AVVersion · 银幕手帖
+
+本仓库的女优收藏版直接修改了上游的 [multi/index.html](multi/index.html)。下载该文件后用浏览器打开，即可离线使用。当前收录 102 张人物卡，JULIA、白峰美羽和相泽南各有一张 UR。
+
+人物、卡片、合作厂牌和卡包条件都内嵌在该文件中，分别搜索 `globalThis.PEOPLE`、`globalThis.CARD_EDITIONS` 和 `globalThis.ALBUM_LABELS` 即可定位。扩充图鉴时保留已有卡片 ID 和编号。人物肖像的原图、摄影者与许可列在游戏的「说明」里。[主题包待办](TODO.md)
+
+本版单独使用 `screen-album.upstream-multi.v1` 保存进度，支持在「存档」中导入旧版《银幕手帖》的 JSON。以下为上游项目说明。
+
+## 1 in 100 Billion · 1000亿分之一
 
 从地球历史上的所有人类中抽一张卡，看看这一次你会是谁。
 

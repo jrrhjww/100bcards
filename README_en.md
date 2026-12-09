@@ -1,5 +1,7 @@
 # 1 in 100 Billion
 
+This fork develops the standalone portrait-card edition in [multi/index.html](multi/index.html). Open the file locally to play. The Chinese [edition notes](README.md) cover the roster, pack configuration, photo credits and save migration. The following documentation describes the upstream project.
+
 Draw one person from every human who ever lived — and see who you get.
 
 [中文说明](README.md) · English
